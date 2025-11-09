@@ -34,6 +34,7 @@
 // - arc4random_buf is only available with CONFIG_CRYPTO_RANDOM_POOL=y.
 #if defined(__NuttX__)                               \
     || ((defined(__linux__) || defined(ESP_PLATFORM) \
+         || defined(BH_PLATFORM_LIONS)               \
          || defined(__COSMOPOLITAN__))               \
         && (!defined(__GLIBC__) || __GLIBC__ > 2     \
             || (__GLIBC__ == 2 && __GLIBC_MINOR__ >= 25)))
